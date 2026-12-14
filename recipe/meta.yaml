@@ -3,7 +3,7 @@
 
 package:
   name: r-dofuture
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: cf1be2dc703ce363108fc6895172ec1abd6b501ec9bd69f598a433c884226084
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
